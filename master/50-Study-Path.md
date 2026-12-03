@@ -1,24 +1,27 @@
 ---
-document_id: "university_operations_research_en:study-path"
-series_id: "university_operations_research_en:_index"
-series_part: 19
-document_version: "1.0.0"
-created: "2026-12-02"
-updated: "2026-12-02"
-title: "Study path"
-author: "Stephan Kühn"
-document_type: "Support material"
-project_name: "Learning Courses"
-course: "Operations Research"
-language: "en"
-group: "Course material"
-study_level: "Bachelor foundations"
-study_role: "Course support"
-categories: ["Education/Learning Courses", "University/Operations Research"]
-keywords: ["Study path"]
-website: "https://monowlith.com"
-github: "https://github.com/Monowlith-com/learning-courses-university-operations-research-en"
-license: "CC BY-NC-SA 4.0 International"
+document_id: university_operations_research_en:study-path
+series_id: university_operations_research_en:_index
+series_part: 21
+document_version: 1.0.1
+created: '2026-12-02'
+updated: '2026-12-03'
+title: Study path
+author: Stephan Kühn
+document_type: Support material
+project_name: Learning Courses
+course: Operations Research
+language: en
+group: Course material
+study_level: Bachelor foundations
+study_role: Course support
+categories:
+- Education/Learning Courses
+- University/Operations Research
+keywords:
+- Study path
+website: https://monowlith.com
+github: https://github.com/Monowlith-com/learning-courses-university-operations-research-en
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Study path {#study-path}
@@ -33,6 +36,8 @@ license: "CC BY-NC-SA 4.0 International"
 - [M6 – Stochastic models and queues](30-M06-L01.md) — Complete the exercises before starting the next section.
 - [M7 – Inventory, simulation and decision analysis](30-M07-L01.md) — Complete the exercises before starting the next section.
 - [M8 – Multiobjective optimization and integrated case study](30-M08-L01.md) — Complete the exercises before starting the next section.
+
+- [M9 – Extension: Model validation and solution algorithms](30-M09-L01.md) — Extend the methods using the worked and applied examples.
 
 ## Self-assessment {#S2}
 

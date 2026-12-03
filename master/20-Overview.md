@@ -1,31 +1,34 @@
 ---
-document_id: "university_operations_research_en:_index"
-series_id: "university_operations_research_en:_index"
+document_id: university_operations_research_en:_index
+series_id: university_operations_research_en:_index
 series_part: 2
-document_version: "1.0.0"
-created: "2026-12-02"
-updated: "2026-12-02"
-title: "University · Operations Research"
-author: "Stephan Kühn"
-document_type: "Course overview"
-project_name: "Learning Courses"
-course: "Operations Research"
-language: "en"
-group: "Course material"
-study_level: "Bachelor foundations"
-study_role: "Course support"
-categories: ["Education/Learning Courses", "University/Operations Research"]
-keywords: ["Operations Research"]
-website: "https://monowlith.com"
-github: "https://github.com/Monowlith-com/learning-courses-university-operations-research-en"
-license: "CC BY-NC-SA 4.0 International"
+document_version: 1.0.1
+created: '2026-12-02'
+updated: '2026-12-03'
+title: University · Operations Research
+author: Stephan Kühn
+document_type: Course overview
+project_name: Learning Courses
+course: Operations Research
+language: en
+group: Course material
+study_level: Bachelor foundations
+study_role: Course support
+categories:
+- Education/Learning Courses
+- University/Operations Research
+keywords:
+- Operations Research
+website: https://monowlith.com
+github: https://github.com/Monowlith-com/learning-courses-university-operations-research-en
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Course overview – University · Operations Research {#kurseinstieg}
 
 ## Purpose and entry {#S1}
 
-This compact bilingual self-study course is intended for students and prospective students at introductory university level. Prerequisites: Linear algebra, elementary probability and calculus. Learning aims are to explain core models, work through examples independently and test conclusions against assumptions. 8 modules containing 16 lessons are provided. The course confers no university degree.
+This compact bilingual self-study course is intended for students and prospective students at introductory university level. Prerequisites: Linear algebra, elementary probability and calculus. Learning aims are to explain core models, work through examples independently and test conclusions against assumptions. 9 modules containing 18 lessons are provided. The course confers no university degree.
 
 ## Modules and lessons {#S2}
 
@@ -84,6 +87,11 @@ Focus: Dominance, weighting, Verification, validation.
 
 - [M8-L1 – Pareto efficiency and trade-offs](30-M08-L01.md)
 - [M8-L2 – Case study: capacity planning and validation](30-M08-L02.md)
+
+### M9 – Extension: Model validation and solution algorithms {#M9}
+
+- [M9-L1 – Model validation and data quality](30-M09-L01.md)
+- [M9-L2 – Gradients and Newton methods](30-M09-L02.md)
 
 ## Course support {#S3}
 
